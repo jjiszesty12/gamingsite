@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Krunker.io",
+    "url": "https://krunker.io",
+    "thumb": "https://krunker.io/img/promo.jpg",
+    "desc": "Fast-paced browser FPS with parkour and sniping.",
+    "genre": "Shooter"
+  },
+  {
+    "title": "Celeste Classic",
+    "url": "https://mattmakesgames.itch.io/celesteclassic",
+    "thumb": "https://img.itch.zone/aW1hZ2UvNjY0NDUvMzA3NzQ2LnBuZw==/315x250%23c/9bKCwQ.png",
+    "desc": "The original Pico-8 version of the hit platformer.",
+    "genre": "Platform"
+  },
+  {
+    "title": "2048",
+    "url": "https://play2048.co",
+    "thumb": "https://play2048.co/meta/og-image.png",
+    "desc": "Slide and merge tiles to reach 2048.",
+    "genre": "Puzzle"
+  },
+  {
+    "title": "Slope",
+    "url": "https://www.y8.com/games/slope",
+    "thumb": "https://img.y8.com/cloud/y8-thumbs/36113/big.gif",
+    "desc": "Endless 3D runner down a neon tunnel.",
+    "genre": "Arcade"
+  },
+  {
+    "title": "Hextris",
+    "url": "https://hextris.io",
+    "thumb": "https://hextris.io/imgs/hextris_logo.png",
+    "desc": "Tetris re-imagined on a hexagon.",
+    "genre": "Puzzle"
+  }
+]

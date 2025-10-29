@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Games Hub – Play Online Instantly</title>
+  <meta name="description" content="Hand-picked, truly free online games. No installs, no sign-ups, no ads on our page." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🎮 Free Games Hub</h1>
+    <p>Play instantly — no downloads, no spam.</p>
+    <input id="search" type="search" placeholder="Search games…" autocomplete="off" />
+  </header>
+
+  <main id="game-grid"></main>
+
+  <footer>
+    <small>Built with ❤️ and vanilla code. <a href="https://github.com/YOURNAME/free-games-site" target="_blank">Fork on GitHub</a></small>
+  </footer>
+
+  <script>
+    // inject games from JSON
+    fetch('games.json')
+      .then(r => r.json())
+      .then(render)
+      .catch(() => document.getElementById('game-grid').innerHTML = '<p>Failed to load games.</p>');
+
+    function render(list) {
+      const grid = document.getElementById('game-grid');
+      const search = document.getElementById('search');
+
+      function draw(filter = '') {
+        grid.innerHTML = list
+          .filter(g => g.title.toLowerCase().includes(filter))
+          .map(g => `
+            <a class="card" href="${g.url}" target="_blank" rel="noopener">
+              <img loading="lazy" src="${g.thumb}" alt="${g.title}" />
+              <h3>${g.title}</h3>
+              <p>${g.desc}</p>
+              <span class="tag">${g.genre}</span>
+            </a>`)
+          .join('');
+      }
+      draw();
+      search.oninput = e => draw(e.target.value.toLowerCase());
+    }
+  </script>
+</body>
+</html>
